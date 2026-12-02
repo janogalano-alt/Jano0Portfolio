@@ -1,2 +1,2 @@
-# Jano0Portfolio
-My personal portfolio website 
+# Jano-Github.
+My Personal Portfolio Website 
